@@ -48,3 +48,7 @@ account. You are responsible for anything you run.
 
 ## Licence
 MIT. See `LICENSE`.
+
+## Also by me
+Not into trading bots? I also made a Google Sheets Portfolio Tracker for Indian investors (paid, optional; this repo stays free and open source):
+https://4708182581087.gumroad.com/l/portfolio-tracker-india
