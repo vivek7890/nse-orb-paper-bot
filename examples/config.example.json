@@ -1,0 +1,27 @@
+{
+  "mode": "offline",
+  "live_trading_enabled": false,
+  "risk": {
+    "max_risk_per_trade_pct": "0.005",
+    "max_daily_loss_pct": "0.01",
+    "max_open_positions": 1,
+    "max_trades_per_day": 3,
+    "max_tick_age_seconds": 5,
+    "max_clock_skew_seconds": 2,
+    "max_account_age_seconds": 60,
+    "market_order_price_buffer_pct": "0.005",
+    "max_limit_price_deviation_pct": "0.02",
+    "max_order_value": null,
+    "max_order_quantity": null,
+    "allowed_exchanges": ["NSE"],
+    "intraday_only": true,
+    "allow_overnight": false,
+    "allow_leverage": false,
+    "allow_derivatives": false,
+    "allow_short_selling": false
+  },
+  "session": {
+    "entry_cutoff": "14:45",
+    "square_off_time": "15:15"
+  }
+}

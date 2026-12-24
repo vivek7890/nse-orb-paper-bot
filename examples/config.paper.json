@@ -1,0 +1,50 @@
+{
+  "mode": "paper",
+  "live_trading_enabled": false,
+  "broker": "angel_one",
+  "instruments": [
+    "RELIANCE",
+    "SBIN",
+    "INFY",
+    "HDFCBANK",
+    "TCS"
+  ],
+  "strategy": {
+    "name": "orb",
+    "range_minutes": 15,
+    "reward_risk": "2",
+    "max_range_pct": "0.02",
+    "max_entries_per_day": 1,
+    "exit_retry_seconds": 5
+  },
+  "feed": {
+    "source": "websocket",
+    "poll_interval_seconds": "0.5",
+    "candle_minutes": 1
+  },
+  "paper": {
+    "starting_capital": "100000",
+    "slippage_bps": "5"
+  },
+  "risk": {
+    "max_risk_per_trade_pct": "0.005",
+    "max_daily_loss_pct": "0.01",
+    "max_open_positions": 1,
+    "max_trades_per_day": 3,
+    "max_tick_age_seconds": 5,
+    "max_clock_skew_seconds": 2,
+    "max_account_age_seconds": 60,
+    "market_order_price_buffer_pct": "0.005",
+    "max_limit_price_deviation_pct": "0.02",
+    "max_order_value": null,
+    "max_order_quantity": null,
+    "allowed_exchanges": [
+      "NSE"
+    ]
+  },
+  "session": {
+    "entry_cutoff": "14:45",
+    "square_off_time": "15:15"
+  },
+  "journal_dir": "runs"
+}

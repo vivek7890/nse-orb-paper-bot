@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+# Never commit credentials or local runtime config
+.env
+*.env
+config.local.json
+secrets/
+runs/
+KILL
+logs/
+data/
+.venv/
+src/*.egg-info/
+__pycache__/
+*.pyc
+data/
+config/*.env
+
+# env files with a tenant suffix (e.g. .env.demo)
+.env.*
+!.env.example
+*.bak*
+/config/

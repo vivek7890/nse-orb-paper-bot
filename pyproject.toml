@@ -1,0 +1,19 @@
+[project]
+name = "nse-trading-bot"
+version = "0.3.0.dev1"   # Phase 1: WebSocket feed, 1-min ORB, Telegram alerts, order adapter (live refused)
+description = "NSE intraday ORB bot: Angel One SmartAPI market data, risk engine, paper execution"
+requires-python = ">=3.11"
+dependencies = [
+    "websocket-client>=1.6,<2",   # WebSocket market-data feed
+    "flask>=3,<4",                # local dashboard only (trading_bot.dashboard); the bot never imports it
+]
+
+[project.scripts]
+dashboard = "trading_bot.dashboard.app:main"
+# Takes effect only once the project is installed (see the note below). Until then:
+#   PYTHONPATH=src .venv/bin/python -m trading_bot.dashboard.app
+
+# No build backend is configured on purpose: M1 is not installed or packaged.
+# Setup:   python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
+# Tests:   PYTHONPATH=src .venv/bin/python -m unittest discover -s tests/unit -t .
+#          (plain python3 also works; the SDK cross-check and the Flask dashboard tests are then skipped)

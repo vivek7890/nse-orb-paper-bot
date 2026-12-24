@@ -1,0 +1,4 @@
+# Runtime: only needed for feed.source = "websocket" (the default). REST mode and the tests are stdlib-only.
+websocket-client>=1.6,<2
+# Dashboard only (python -m trading_bot.dashboard.app). The trading bot does not import it.
+flask>=3,<4

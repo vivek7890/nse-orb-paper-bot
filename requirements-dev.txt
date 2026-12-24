@@ -1,0 +1,4 @@
+-r requirements.txt
+# Reference only: tests/unit/test_websocket.py cross-checks our packet parser against the SDK's.
+# The bot does not import it at runtime (its WebSocket class disables TLS certificate checks).
+smartapi-python==1.5.5
